@@ -1,0 +1,1 @@
+export function wireFilterDrawer(btn,drawer,close){if(!btn||!drawer||!close)return; btn.addEventListener('click',()=>drawer.classList.add('open')); close.addEventListener('click',()=>drawer.classList.remove('open'));}
