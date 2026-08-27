@@ -1,0 +1,2 @@
+import {wishlistService} from '../services/wishlistService.js';
+export function createWishlistButton(productId){const b=document.createElement('button'); b.className='btn'; const render=()=>b.textContent=wishlistService.isInWishlist(productId)?'♥ Wishlist':'♡ Wishlist'; render(); b.onclick=()=>{wishlistService.isInWishlist(productId)?wishlistService.remove(productId):wishlistService.add(productId);render();}; return b;}

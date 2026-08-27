@@ -1,0 +1,1 @@
+export function categoryCard(c){const a=document.createElement('a'); a.className='card'; a.href=`${c.id}.html`; a.style.padding='1rem'; a.innerHTML=`<h3>${c.name}</h3><p>${c.description}</p>`; return a;}
